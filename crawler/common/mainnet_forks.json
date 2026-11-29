@@ -1,0 +1,100 @@
+{
+ "forks": [
+  {
+   "hash": "fc64ec04",
+   "next": 1150000,
+   "activated_by": "genesis"
+  },
+  {
+   "hash": "97c2c34c",
+   "next": 1920000,
+   "activated_by": "block 1150000"
+  },
+  {
+   "hash": "91d1f948",
+   "next": 2463000,
+   "activated_by": "block 1920000"
+  },
+  {
+   "hash": "7a64da13",
+   "next": 2675000,
+   "activated_by": "block 2463000"
+  },
+  {
+   "hash": "3edd5b10",
+   "next": 4370000,
+   "activated_by": "block 2675000"
+  },
+  {
+   "hash": "a00bc324",
+   "next": 7280000,
+   "activated_by": "block 4370000"
+  },
+  {
+   "hash": "668db0af",
+   "next": 9069000,
+   "activated_by": "block 7280000"
+  },
+  {
+   "hash": "879d6e30",
+   "next": 9200000,
+   "activated_by": "block 9069000"
+  },
+  {
+   "hash": "e029e991",
+   "next": 12244000,
+   "activated_by": "block 9200000"
+  },
+  {
+   "hash": "0eb440f6",
+   "next": 12965000,
+   "activated_by": "block 12244000"
+  },
+  {
+   "hash": "b715077d",
+   "next": 13773000,
+   "activated_by": "block 12965000"
+  },
+  {
+   "hash": "20c327fc",
+   "next": 15050000,
+   "activated_by": "block 13773000"
+  },
+  {
+   "hash": "f0afd0e3",
+   "next": 1681338455,
+   "activated_by": "block 15050000"
+  },
+  {
+   "hash": "dce96c2d",
+   "next": 1710338135,
+   "activated_by": "time 1681338455"
+  },
+  {
+   "hash": "9f3d2254",
+   "next": 1746612311,
+   "activated_by": "time 1710338135"
+  },
+  {
+   "hash": "c376cf8b",
+   "next": 1764798551,
+   "activated_by": "time 1746612311"
+  },
+  {
+   "hash": "5167e2a6",
+   "next": 1765290071,
+   "activated_by": "time 1764798551"
+  },
+  {
+   "hash": "cba2a1c0",
+   "next": 1767747671,
+   "activated_by": "time 1765290071"
+  },
+  {
+   "hash": "07c9462e",
+   "next": 0,
+   "activated_by": "time 1767747671"
+  }
+ ],
+ "source": "go-ethereum core/forkid, params.MainnetChainConfig"
+}

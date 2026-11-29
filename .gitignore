@@ -1,0 +1,6 @@
+.env
+blocklist.txt
+__pycache__/
+*.pyc
+.venv/
+monitor/observer/observer

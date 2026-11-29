@@ -1,0 +1,136 @@
+{
+ "from_utc": "2026-10-25T00:00:00",
+ "to_utc": "2026-11-24T00:00:00",
+ "snapshot_utc": "2026-11-25 11:29",
+ "crawler_definition": "discv4, fork ID verified as mainnet, client version recorded, first seen in discovery before the period end and last seen at or after the period start",
+ "clients": {
+  "geth": {
+   "crawler": 2645,
+   "observer": 6529,
+   "observer_in_crawler": 2204,
+   "continents": {
+    "EU": 1301,
+    "NA": 914,
+    "AS": 376,
+    "OC": 41,
+    "SA": 6,
+    "AF": 6,
+    "unknown": 1
+   },
+   "analysed": "1.17.10",
+   "with_version": 2624,
+   "on_analysed_line": 1749,
+   "most_common": "1.16.7",
+   "most_common_n": 511
+  },
+  "reth": {
+   "crawler": 468,
+   "observer": 1213,
+   "observer_in_crawler": 294,
+   "continents": {
+    "EU": 151,
+    "NA": 217,
+    "AS": 89,
+    "OC": 11,
+    "SA": 0,
+    "AF": 0,
+    "unknown": 0
+   },
+   "analysed": "2.8.1",
+   "with_version": 468,
+   "on_analysed_line": 71,
+   "most_common": "2.5.2",
+   "most_common_n": 71
+  },
+  "nethermind": {
+   "crawler": 1230,
+   "observer": 1621,
+   "observer_in_crawler": 1018,
+   "continents": {
+    "EU": 590,
+    "NA": 459,
+    "AS": 92,
+    "OC": 62,
+    "SA": 10,
+    "AF": 17,
+    "unknown": 0
+   },
+   "analysed": "2.2.1",
+   "with_version": 1230,
+   "on_analysed_line": 550,
+   "most_common": "2.2.0",
+   "most_common_n": 428
+  },
+  "besu": {
+   "crawler": 607,
+   "observer": 339,
+   "observer_in_crawler": 256,
+   "continents": {
+    "EU": 284,
+    "NA": 248,
+    "AS": 31,
+    "OC": 23,
+    "SA": 3,
+    "AF": 18,
+    "unknown": 0
+   },
+   "analysed": "26.10.1",
+   "with_version": 549,
+   "on_analysed_line": 78,
+   "most_common": "26.11.1",
+   "most_common_n": 115
+  },
+  "erigon": {
+   "crawler": 134,
+   "observer": 278,
+   "observer_in_crawler": 25,
+   "continents": {
+    "EU": 58,
+    "NA": 48,
+    "AS": 28,
+    "OC": 0,
+    "SA": 0,
+    "AF": 0,
+    "unknown": 0
+   },
+   "analysed": "3.8.0",
+   "with_version": 132,
+   "on_analysed_line": 1,
+   "most_common": "3.3.10",
+   "most_common_n": 68
+  },
+  "other": {
+   "crawler": 108,
+   "observer": 201,
+   "observer_in_crawler": 44,
+   "continents": {
+    "EU": 47,
+    "NA": 45,
+    "AS": 15,
+    "OC": 1,
+    "SA": 0,
+    "AF": 0,
+    "unknown": 0
+   }
+  }
+ },
+ "unknown": {
+  "crawler": 4968,
+  "continents": {
+   "EU": 2650,
+   "NA": 1882,
+   "AS": 379,
+   "OC": 33,
+   "SA": 9,
+   "AF": 11,
+   "unknown": 4
+  }
+ },
+ "unmapped_countries": [
+  "Ethiopia"
+ ],
+ "crawler_total": 5192,
+ "mainnet_total": 10160,
+ "observer_total": 10181,
+ "observer_in_crawler_total": 3842
+}

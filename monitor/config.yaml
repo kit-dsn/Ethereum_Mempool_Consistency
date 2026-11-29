@@ -1,0 +1,74 @@
+# Configuration of observer and aggregator.
+# Every run copies this file, its SHA-256 and the git commit into <data_root>/runs/<run_id>.json.
+# Raise config_version whenever a value changes that affects the measurement.
+config_version: 4
+
+data_root: /var/lib/mempool-consistency
+
+reth:
+  rpc_url: http://127.0.0.1:8504
+  p2p_port: 8500            # our own node, added as static peer "self" (reference only)
+  head_poll_ms: 1000
+
+p2p:
+  listen_addr: ":30311"     # TCP and UDP (discovery)
+  max_peers: 400
+  max_pending_peers: 300
+  eth_versions: [69, 68]
+  dns_discovery: true
+  status_timeout_s: 5
+  serve_headers_max: 16     # GetBlockHeaders are answered from our node, at most this many headers per request
+
+m1:                          # queries for sampled transactions
+  sample_rate: 0.05          # share of fresh non-blob txs that are queried, chosen at first sight by hash bytes 1-2
+  ages_s: [0, 1, 2, 3, 4, 5, 10, 30, 60, 120, 300]   # 0 = next dispatcher tick
+  tick_ms: 1000              # dispatcher period: at most one probe round per peer per tick
+  max_hashes_per_request: 128
+  max_expected_bytes_per_request: 65536
+  reply_timeout_s: 5
+  stop_empty_rounds: 2       # stop after this many consecutive rounds with no holder ...
+  stop_empty_min_age_s: 10   # ... at ages of at least this many seconds
+
+m2:                          # recording of forwarded transactions
+  subsample_first_byte_below: 32   # deterministic 32/256 = 1/8 of all txs by hash
+  session_warmup_s: 10             # receipts this soon after session start are flagged
+
+body:
+  rpc_after_ms: 300          # ask our node for a missing body after this delay
+  peer_fetch_after_ms: 800   # then ask one announcing peer (M1-sampled txs: the first announcer at once)
+  peer_fetch_max_hashes: 128
+
+limits:                      # serving limits of the client types, used to detect truncated answers
+  response_bytes_erigon: 102400
+  response_bytes_default: 2097152
+  truncation_margin: 0.10
+
+storage:
+  file_window_s: 300
+  queue_rows: 400000         # bounded queue per stream
+  retention_raw_days: 180
+  budget_gib: 300
+  warn_free_gib: 300
+
+heartbeat_s: 10
+live_snapshot_s: 5
+tx_state_ttl_s: 600
+tx_seen_memory_s: 10800     # a hash seen again within this time is a re-sighting, not a new first sight
+
+ntp:
+  server: pool.ntp.org
+  interval_s: 600
+
+aggregator:
+  interval_s: 300            # processing cycle
+  process_delay_s: 900       # a raw window is processed once it ended this long ago (tx rows lag 30 s,
+                             # probe replies up to 5 s, sampled txs are probed up to 300 s after first sight)
+  min_uptime_s: 300          # M1/M2: first sight must lie this long after a run start or gap (startup artifact)
+  m3_min_uptime_s: 1800      # M3: "never seen" is only meaningful after this much continuous observation
+  max_peer_lag_blocks: 64    # answers of peers lagging more are excluded (2 x range-update interval)
+  clients: [geth, reth, nethermind, besu, erigon]
+  jaccard_age_s: 5           # probe age used for pairwise similarity
+  jaccard_min_shared: 50     # minimum shared answered txs per peer pair
+  m2_grid_s: [0.25, 0.5, 1, 2, 5, 10, 30]
+  candidates_every_s: 3600   # export of known mainnet nodes from the crawler database
+  compact_after_days: 1      # merge a closed day's 5-minute raw files into one file per stream

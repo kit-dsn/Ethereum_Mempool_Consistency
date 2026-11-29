@@ -1,0 +1,11 @@
+{
+ "from": "2026-10-25T00:00:00",
+ "to": "2026-11-24T00:00:00",
+ "questions": 34208,
+ "questions_funded": 2317,
+ "funded_only_next_block": 920,
+ "head_questions": 3352,
+ "head_funded": 491,
+ "head_cov_funded": 0.9161497260331019,
+ "head_cov_rest": 0.06215603492750489
+}

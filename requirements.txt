@@ -1,0 +1,8 @@
+# aggregator (monitor/aggregator) and analysis scripts (analysis/)
+duckdb==1.4.1
+pyarrow==21.0.0
+numpy==2.3.3
+PyYAML==6.0.2
+psycopg[binary]==3.2.10
+matplotlib==3.10.7
+pytest==8.4.2

@@ -1,0 +1,117 @@
+{
+ "from_ns": 1792877120000000000,
+ "to_ns": 1792963520000000000,
+ "dumpster": {
+  "n": 717585,
+  "included": 696823,
+  "seen": 717585,
+  "seen_included": 696823,
+  "seen_not_included": 20762,
+  "seen_by_us_before_slot": 629267,
+  "dumpster_before_slot": 633156
+ },
+ "delay_ms": {
+  "n": 717585,
+  "p10": -47.2860218,
+  "median": 22.901155,
+  "p90": 38.4474564,
+  "p99": 44.179293,
+  "share_we_first": 0.41894549077809595,
+  "share_gt_1s": 2.7871262637875654e-06,
+  "share_gt_3s": 0.0
+ },
+ "blocks": {
+  "txs": 1504579,
+  "not_seen_by_us": 864982,
+  "not_seen_by_us_dumpster_before": 4373,
+  "dumpster_before": 621955,
+  "both_before": 617582
+ },
+ "classes": [
+  {
+   "class": "C",
+   "n": 579156,
+   "in_dumpster": 578790,
+   "included": 579030,
+   "included_not_in_dumpster": 364
+  },
+  {
+   "class": "in a block before first sight",
+   "n": 94226,
+   "in_dumpster": 67506,
+   "included": 94226,
+   "included_not_in_dumpster": 26720
+  },
+  {
+   "class": "E, competing version",
+   "n": 40039,
+   "in_dumpster": 22796,
+   "included": 6807,
+   "included_not_in_dumpster": 1309
+  },
+  {
+   "class": "E, other",
+   "n": 29977,
+   "in_dumpster": 29911,
+   "included": 29910,
+   "included_not_in_dumpster": 66
+  },
+  {
+   "class": "U",
+   "n": 17640,
+   "in_dumpster": 14523,
+   "included": 13191,
+   "included_not_in_dumpster": 996
+  },
+  {
+   "class": "B",
+   "n": 11795,
+   "in_dumpster": 0,
+   "included": 11440,
+   "included_not_in_dumpster": 11440
+  },
+  {
+   "class": "R",
+   "n": 11059,
+   "in_dumpster": 1165,
+   "included": 494,
+   "included_not_in_dumpster": 180
+  },
+  {
+   "class": "N",
+   "n": 9322,
+   "in_dumpster": 557,
+   "included": 2726,
+   "included_not_in_dumpster": 2246
+  },
+  {
+   "class": "E, 16 or more per sender",
+   "n": 6561,
+   "in_dumpster": 1349,
+   "included": 6473,
+   "included_not_in_dumpster": 5208
+  },
+  {
+   "class": "unknown",
+   "n": 900,
+   "in_dumpster": 0,
+   "included": 0,
+   "included_not_in_dumpster": 0
+  },
+  {
+   "class": "F",
+   "n": 652,
+   "in_dumpster": 453,
+   "included": 439,
+   "included_not_in_dumpster": 7
+  }
+ ],
+ "dumpster_side": {
+  "fresh": 716750,
+  "resighted": 24,
+  "other_path": 811,
+  "never": 0
+ },
+ "from_utc": "2026-10-24T21:25:20",
+ "to_utc": "2026-10-25T21:25:20"
+}
